@@ -36,7 +36,7 @@ PyJWT==2.12.1
 slowapi==0.1.9
 
 # Migrations
-alembic==1.18.4
+alembic==1.20.1
 
 # Email
 resend==2.27.0
