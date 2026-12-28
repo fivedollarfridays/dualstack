@@ -7,7 +7,7 @@ pydantic-settings==2.13.1
 fastapi-clerk-auth==0.0.9
 
 # HTTP client
-httpx==0.28.1
+httpx==0.29.0
 
 # Database
 SQLAlchemy==2.0.49
