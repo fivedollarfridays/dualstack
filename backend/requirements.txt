@@ -23,7 +23,7 @@ python-multipart==0.0.31
 stripe==14.4.1
 
 # Logging
-structlog==25.5.0
+structlog==26.1.0
 python-json-logger==2.0.7
 
 # Metrics
